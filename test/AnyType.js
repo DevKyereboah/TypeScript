@@ -1,0 +1,14 @@
+var ages;
+ages = 25;
+ages = true;
+console.log(ages);
+ages = 'hello';
+console.log(ages);
+var mix = [];
+mix.push(5);
+mix.push('mario');
+mix.push(false);
+console.log(mix);
+var ninjase;
+ninjase = { name: 25, age: "age" };
+console.log(ninjase);
